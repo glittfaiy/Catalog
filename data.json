@@ -199,6 +199,16 @@
       "image": "images/elochnye-snezhinki.webp",
       "set": false,
       "post": 551
+    },
+     {
+      "id": 20,
+      "name": "ббббб",
+      "category": "Обвесы",
+      "price": 200,
+      "description": "Трендовые ёлочные игрушки.\nРазмер легко изменить под свои задачи — сделать игрушку больше или меньше.\nФайл в формате 3MF",
+      "image": "images/123.jpeg",
+      "set": false,
+      "post": 551
     }
   ]
 }
